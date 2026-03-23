@@ -1,3 +1,6 @@
+**Aluno:** Caio Augusto Ferreira Belom
+**RA:** 10743308
+
 # Projeto Feira Fresca - Storyboard
 
 ## Fluxo Principal (Caminho Feliz)
