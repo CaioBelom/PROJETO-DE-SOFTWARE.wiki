@@ -65,7 +65,7 @@
 ## Protótipo
 
 Link do Figma:
-https://www.figma.com/proto/WDJ93w8WMiLeCea4jjwOxF/Feira-Fresca?node-id=154-166&t=wPW5P2oQbIW4Kjqe-1&starting-point-node-id=26%3A2
+https://www.figma.com/proto/WDJ93w8WMiLeCea4jjwOxF/Feira-Fresca?node-id=0-1&t=WCW3azNPHeqSZpJ8-1
 
 ---
 
