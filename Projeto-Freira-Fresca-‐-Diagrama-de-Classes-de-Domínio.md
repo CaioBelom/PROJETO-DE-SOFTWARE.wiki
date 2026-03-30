@@ -42,6 +42,7 @@ O modelo foi construído seguindo os princípios da orientação a objetos, busc
 - **CartaoCredito**: representa os dados do cartão utilizado no pagamento.
 - **Protocolo**: representa a confirmação da assinatura realizada.
 
+## Vídeo Explicativo
 
 Link do vídeo:
 https://drive.google.com/file/d/10gTtXT6JGr6nuRs8aG9_owjyHZzD2BDH/view?usp=sharing
