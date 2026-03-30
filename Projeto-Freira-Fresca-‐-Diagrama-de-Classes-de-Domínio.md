@@ -45,4 +45,4 @@ O modelo foi construído seguindo os princípios da orientação a objetos, busc
 ## Vídeo Explicativo
 
 Link do vídeo:
-https://drive.google.com/file/d/10gTtXT6JGr6nuRs8aG9_owjyHZzD2BDH/view?usp=sharing
+https://drive.google.com/file/d/1JPiztuhoJO5f4EfCSLZdrGTriOchNBXP/view?usp=sharing
