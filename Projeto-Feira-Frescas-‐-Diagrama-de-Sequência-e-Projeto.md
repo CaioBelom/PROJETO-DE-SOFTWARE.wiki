@@ -32,8 +32,17 @@ Neste cenário, o usuário informa o código recebido e o sistema valida o códi
   <img src="https://github.com/user-attachments/assets/ad7a84d4-51f3-4840-a932-26f6a592f6f5" width="1000"/>
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9e3e9e21-0f65-4d62-b974-21de0ca6bf45" width="1000"/>
+</p>
+
 ## Cenário 3 - Escolha de Plano
 Neste cenário, o usuário seleciona um plano e o sistema consulta os dados do plano e disponibiliza o catálogo de produtos.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cace77b1-0d04-4886-a39f-1f8be2106c86" width="1000"/>
+</p>
+
 ## Cenário 4 - Seleção de Produtos
 Neste cenário, o usuário escolhe os produtos e o sistema valida a disponibilidade e cria a cesta semanal.
 ## Cenário 5 - Endereço e Pagamento
