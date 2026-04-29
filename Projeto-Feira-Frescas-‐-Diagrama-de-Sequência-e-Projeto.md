@@ -17,10 +17,21 @@ Os diagramas representam o fluxo completo do sistema, desde a entrada do usuári
 ## Cenário 1 - Cadastro de Celular
 Neste cenário, o usuário informa seu número de celular e o sistema gera e envia um código de verificação para iniciar o processo.
 
-<img width="1348" height="220" alt="Captura de Tela (1)" src="https://github.com/user-attachments/assets/69bb2dcc-0e48-4626-ab30-6bd40da3768b" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7b8d23d2-cacd-455c-953a-bf7a4c35fb54" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fd7c22e5-9dc4-405c-b73e-dc27c5b9a51d" width="1000"/>
+</p>
 
 ## Cenário 2 - Validação de SMS
 Neste cenário, o usuário informa o código recebido e o sistema valida o código, confirmando o acesso e liberando os planos.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ad7a84d4-51f3-4840-a932-26f6a592f6f5" width="1000"/>
+</p>
+
 ## Cenário 3 - Escolha de Plano
 Neste cenário, o usuário seleciona um plano e o sistema consulta os dados do plano e disponibiliza o catálogo de produtos.
 ## Cenário 4 - Seleção de Produtos
