@@ -29,7 +29,7 @@ Neste cenário, o usuário informa seu número de celular e o sistema gera e env
 Neste cenário, o usuário informa o código recebido e o sistema valida o código, confirmando o acesso e liberando os planos.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ad7a84d4-51f3-4840-a932-26f6a592f6f5" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/465bde6d-f455-45ae-afa4-23d3426ea264" width="1000"/>
 </p>
 
 <p align="center">
@@ -39,24 +39,23 @@ Neste cenário, o usuário informa o código recebido e o sistema valida o códi
 ## Cenário 3 - Escolha de Plano
 Neste cenário, o usuário seleciona um plano e o sistema consulta os dados do plano e disponibiliza o catálogo de produtos.
 
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c8836174-2968-4a4b-a59b-d9959465159f" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/3afbaa9c-fa36-4d2e-b325-a97afee9bd0a" width="1000"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/cace77b1-0d04-4886-a39f-1f8be2106c86" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/6619166b-028f-485a-87a2-497af0142f42" width="1000"/>
 </p>
 
 ## Cenário 4 - Seleção de Produtos
 Neste cenário, o usuário escolhe os produtos e o sistema valida a disponibilidade e cria a cesta semanal.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/67a46f6e-e20f-41f2-8213-388738570722" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/15467b09-89a6-4427-b099-bd1676de75e5" width="1000"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/24512125-624a-4db4-aa03-42963c3335dc" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/e508184e-fe20-4f40-85c3-e7606ecbd821" width="1000"/>
 </p>
 
 ## Cenário 5 - Endereço
@@ -64,20 +63,22 @@ Neste cenário, o usuário informa o endereço, o sistema registra os dados e pr
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/86b7aefd-637a-4e61-ae5f-5bfcc21b6f7a" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/72d1ba72-fa63-48c9-83f9-43933fde8551" width="1000"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/807cc1aa-b67c-40a0-b441-8ecc69f1160f" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/71631cf0-8e7e-4a0a-8ffa-049c72d58a79" width="1000"/>
 </p>
+
+
 
 ## Cenário 6 - Pagamento e Confirmação da Assinatura
 Neste cenário, o sistema gera um protocolo e apresenta a confirmação final da assinatura ao usuário.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b6612230-3288-4168-a5d1-d9831ede77a9" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/0e1f0eaf-4b13-4539-8aa8-3f53696c466f" width="1000"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a23f1e45-911c-4e6e-9a50-23027817bec9" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/139e6c60-066c-4c09-92e7-bc28f9c99472" width="1000"/>
 </p>
