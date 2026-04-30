@@ -82,3 +82,16 @@ Neste cenário, o sistema gera um protocolo e apresenta a confirmação final da
 <p align="center">
   <img src="https://github.com/user-attachments/assets/139e6c60-066c-4c09-92e7-bc28f9c99472" width="1000"/>
 </p>
+
+---
+
+## Vídeo Explicativo
+
+Link do vídeo:
+https://drive.google.com/file/d/10gTtXT6JGr6nuRs8aG9_owjyHZzD2BDH/view?usp=sharing
+
+---
+
+## Observação
+
+Este protótipo representa o fluxo principal do sistema (caminho feliz), desde o cadastro até a confirmação da assinatura.
