@@ -39,13 +39,45 @@ Neste cenário, o usuário informa o código recebido e o sistema valida o códi
 ## Cenário 3 - Escolha de Plano
 Neste cenário, o usuário seleciona um plano e o sistema consulta os dados do plano e disponibiliza o catálogo de produtos.
 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c8836174-2968-4a4b-a59b-d9959465159f" width="1000"/>
+</p>
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/cace77b1-0d04-4886-a39f-1f8be2106c86" width="1000"/>
 </p>
 
 ## Cenário 4 - Seleção de Produtos
 Neste cenário, o usuário escolhe os produtos e o sistema valida a disponibilidade e cria a cesta semanal.
-## Cenário 5 - Endereço e Pagamento
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/67a46f6e-e20f-41f2-8213-388738570722" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/24512125-624a-4db4-aa03-42963c3335dc" width="1000"/>
+</p>
+
+## Cenário 5 - Endereço
 Neste cenário, o usuário informa o endereço, o sistema registra os dados e processa o pagamento com validação do cartão.
-## Cenário 6 - Confirmação da Assinatura
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/86b7aefd-637a-4e61-ae5f-5bfcc21b6f7a" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/807cc1aa-b67c-40a0-b441-8ecc69f1160f" width="1000"/>
+</p>
+
+## Cenário 6 - Pagamento e Confirmação da Assinatura
 Neste cenário, o sistema gera um protocolo e apresenta a confirmação final da assinatura ao usuário.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b6612230-3288-4168-a5d1-d9831ede77a9" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a23f1e45-911c-4e6e-9a50-23027817bec9" width="1000"/>
+</p>
