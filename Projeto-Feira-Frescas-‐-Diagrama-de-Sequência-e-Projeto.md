@@ -14,6 +14,17 @@ Nesta etapa foi desenvolvido o Diagrama de Sequência e o Diagrama de Classes de
 
 Os diagramas representam o fluxo completo do sistema, desde a entrada do usuário até a confirmação da assinatura, garantindo correspondência com o protótipo e com o modelo de domínio.
 
+---
+# Diagrama de Sequência
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8e72418f-097a-4829-bc93-9472e0a3d045" width="1000"/>
+</p>
+
+---
+# Diagrama de Classe de Projeto
+
+---
 ## Cenário 1 - Cadastro de Celular
 Neste cenário, o usuário informa seu número de celular e o sistema gera e envia um código de verificação para iniciar o processo.
 
