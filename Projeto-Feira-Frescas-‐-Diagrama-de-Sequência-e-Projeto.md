@@ -18,11 +18,11 @@ Os diagramas representam o fluxo completo do sistema, desde a entrada do usuári
 Neste cenário, o usuário informa seu número de celular e o sistema gera e envia um código de verificação para iniciar o processo.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7b8d23d2-cacd-455c-953a-bf7a4c35fb54" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/f3c333af-bf7e-47a4-88cf-a476d439380b" width="1000"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/fd7c22e5-9dc4-405c-b73e-dc27c5b9a51d" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/12a2eaab-4f75-45af-aa1e-4804ff6d2cb1" width="1000"/>
 </p>
 
 ## Cenário 2 - Validação de SMS
