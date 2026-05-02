@@ -104,4 +104,4 @@ Neste cenário, o sistema gera um protocolo e apresenta a confirmação final da
 ## Vídeo Explicativo
 
 Link do vídeo:
-https://drive.google.com/file/d/10gTtXT6JGr6nuRs8aG9_owjyHZzD2BDH/view?usp=sharing
+https://drive.google.com/file/d/1pBtot6ntsVlOGW90gM96RQ0WBbabNXVs/view?usp=drivesdk
