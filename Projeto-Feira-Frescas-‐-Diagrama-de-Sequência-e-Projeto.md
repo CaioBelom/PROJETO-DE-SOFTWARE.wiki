@@ -18,10 +18,11 @@ Os diagramas representam o fluxo completo do sistema, desde a entrada do usuári
 # Diagrama de Sequência
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8e72418f-097a-4829-bc93-9472e0a3d045" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/bb7ec602-d7ea-4be7-a219-9f63ba1603eb" width="1000"/>
 </p>
 
 ---
+
 # Diagrama de Classe de Projeto
 
 <p align="center">
@@ -38,7 +39,7 @@ Neste cenário, o usuário informa seu número de celular e o sistema gera e env
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/12a2eaab-4f75-45af-aa1e-4804ff6d2cb1" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/7c612558-cc2d-4d62-be66-08ed52efdf3a" width="1000"/>
 </p>
 
 ## Cenário 2 - Validação de SMS
@@ -49,8 +50,9 @@ Neste cenário, o usuário informa o código recebido e o sistema valida o códi
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9e3e9e21-0f65-4d62-b974-21de0ca6bf45" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/80214c89-0f6d-4a5e-957a-489958865beb" width="1000"/>
 </p>
+
 
 ## Cenário 3 - Escolha de Plano
 Neste cenário, o usuário seleciona um plano e o sistema consulta os dados do plano e disponibiliza o catálogo de produtos.
@@ -60,7 +62,7 @@ Neste cenário, o usuário seleciona um plano e o sistema consulta os dados do p
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6619166b-028f-485a-87a2-497af0142f42" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/8fe2b642-8a47-4130-806b-4583ea65ac7c" width="1000"/>
 </p>
 
 ## Cenário 4 - Seleção de Produtos
@@ -71,7 +73,7 @@ Neste cenário, o usuário escolhe os produtos e o sistema valida a disponibilid
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e508184e-fe20-4f40-85c3-e7606ecbd821" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/740af4ce-a715-4e92-95ae-b219f48f1857" width="1000"/>
 </p>
 
 ## Cenário 5 - Endereço
@@ -83,10 +85,8 @@ Neste cenário, o usuário informa o endereço, o sistema registra os dados e pr
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/71631cf0-8e7e-4a0a-8ffa-049c72d58a79" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/af8414bb-cbfc-47c7-8b1b-dc3c59854ac3" width="1000"/>
 </p>
-
-
 
 ## Cenário 6 - Pagamento e Confirmação da Assinatura
 Neste cenário, o sistema gera um protocolo e apresenta a confirmação final da assinatura ao usuário.
@@ -96,7 +96,7 @@ Neste cenário, o sistema gera um protocolo e apresenta a confirmação final da
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/139e6c60-066c-4c09-92e7-bc28f9c99472" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/ac1ade99-10d7-49dc-bbf7-8fbdb28bfeeb" width="1000"/>
 </p>
 
 ---
