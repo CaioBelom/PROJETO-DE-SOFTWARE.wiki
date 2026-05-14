@@ -102,7 +102,6 @@ A aplicação foi estruturada para manter correspondência direta entre os diagr
 
 # Estrutura do Projeto no IntelliJ
 
-(INSERIR PRINT DA ESTRUTURA DO PROJETO)
 <img width="429" height="606" alt="Captura de Tela (179)" src="https://github.com/user-attachments/assets/66a661ef-22c2-4b66-a12e-552dd33b34ad" />
 
 ---
