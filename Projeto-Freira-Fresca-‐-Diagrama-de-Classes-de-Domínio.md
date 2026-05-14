@@ -9,7 +9,7 @@
 ## Diagrama de Classes de Domínio
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/b832cb86-556d-4f2b-9ffb-5ba8e330ab28" width="1000"/>
+<img src="https://github.com/user-attachments/assets/f9b67dc5-5e23-468a-9095-9bab2687bf53" width="1000"/>
 </p>
 
 O diagrama de classes de domínio foi elaborado a partir da análise do cenário do sistema Feira Fresca, identificando as principais entidades envolvidas no processo de assinatura do serviço.
