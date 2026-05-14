@@ -7,3 +7,10 @@
 **RA:** 10743308
 
 # Projeto Feira Fresca - Implementação Java
+
+
+
+## Vídeo Explicativo
+
+Link do vídeo:
+https://drive.google.com/file/d/17lNRa7_bxt2zgdcjoSS_fFzrV9aKbvRu/view?usp=sharing
