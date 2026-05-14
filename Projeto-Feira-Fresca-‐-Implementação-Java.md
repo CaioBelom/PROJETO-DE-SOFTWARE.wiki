@@ -140,7 +140,7 @@ A aplicação foi estruturada para manter correspondência direta entre os diagr
 
 # GitHub
 
-(INSERIR LINK DO REPOSITÓRIO)
+https://github.com/CaioBelom/FeiraFrescaJAVA
 
 ---
 
