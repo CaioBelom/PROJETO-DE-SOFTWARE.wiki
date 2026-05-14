@@ -114,8 +114,13 @@ A aplicação foi estruturada para manter correspondência direta entre os diagr
 
 # Persistência
 
-<img width="212" height="141" alt="Captura de Tela (180)" src="https://github.com/user-attachments/assets/c959b638-6c18-4e44-b7dc-557f408abeb5" />
-<img width="613" height="359" alt="Captura de Tela (181)" src="https://github.com/user-attachments/assets/572feb7c-2054-48ed-a2c4-8d73be458248" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c959b638-6c18-4e44-b7dc-557f408abeb5" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/572feb7c-2054-48ed-a2c4-8d73be458248" width="1000"/>
+</p>
 
 ---
 
