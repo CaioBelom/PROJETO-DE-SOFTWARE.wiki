@@ -109,11 +109,7 @@ A aplicação foi estruturada para manter correspondência direta entre os diagr
 # Execução do Sistema
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ceb90195-5cf3-4d35-871d-0e85555adba7" width="1000"/>
-</p>
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/7c107c0a-8d4b-44a9-8470-992fb51856a9" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/ce420f60-9615-4e38-be17-b7b66666f321" width="1000"/>
 </p>
 
 <p align="center">
@@ -121,7 +117,19 @@ A aplicação foi estruturada para manter correspondência direta entre os diagr
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ce420f60-9615-4e38-be17-b7b66666f321" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/7c107c0a-8d4b-44a9-8470-992fb51856a9" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7c107c0a-8d4b-44a9-8470-992fb51856a9" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ceb90195-5cf3-4d35-871d-0e85555adba7" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/85f14ad5-bc88-40f9-b653-6843b2edc1e1" width="1000"/>
 </p>
 
 ---
