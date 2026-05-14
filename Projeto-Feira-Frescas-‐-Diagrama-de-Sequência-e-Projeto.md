@@ -35,7 +35,7 @@ Os diagramas representam o fluxo completo do sistema, desde a entrada do usuári
 Neste cenário, o usuário informa seu número de celular e o sistema gera e envia um código de verificação para iniciar o processo.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f3c333af-bf7e-47a4-88cf-a476d439380b" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/0aa4457e-f230-4b26-8272-47f56d9bbd47" width="1000"/>
 </p>
 
 <p align="center">
