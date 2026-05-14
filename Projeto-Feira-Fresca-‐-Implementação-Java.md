@@ -109,19 +109,19 @@ A aplicação foi estruturada para manter correspondência direta entre os diagr
 # Execução do Sistema
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ce420f60-9615-4e38-be17-b7b66666f321" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/ce420f60-9615-4e38-be17-b7b66666f321" width="600"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8f598b02-7c3f-45ae-a89f-d93061c471c4" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/8f598b02-7c3f-45ae-a89f-d93061c471c4" width="600"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7c107c0a-8d4b-44a9-8470-992fb51856a9" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/7c107c0a-8d4b-44a9-8470-992fb51856a9" width="600"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/85f14ad5-bc88-40f9-b653-6843b2edc1e1" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/85f14ad5-bc88-40f9-b653-6843b2edc1e1" width="600"/>
 </p>
 
 ---
@@ -129,11 +129,11 @@ A aplicação foi estruturada para manter correspondência direta entre os diagr
 # Persistência
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c959b638-6c18-4e44-b7dc-557f408abeb5" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/c959b638-6c18-4e44-b7dc-557f408abeb5" width="600"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/572feb7c-2054-48ed-a2c4-8d73be458248" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/572feb7c-2054-48ed-a2c4-8d73be458248" width="600"/>
 </p>
 
 ---
