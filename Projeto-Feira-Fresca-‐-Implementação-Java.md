@@ -108,7 +108,21 @@ A aplicação foi estruturada para manter correspondência direta entre os diagr
 
 # Execução do Sistema
 
-(INSERIR PRINT DO TERMINAL FUNCIONANDO)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ceb90195-5cf3-4d35-871d-0e85555adba7" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7c107c0a-8d4b-44a9-8470-992fb51856a9" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8f598b02-7c3f-45ae-a89f-d93061c471c4" width="1000"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ce420f60-9615-4e38-be17-b7b66666f321" width="1000"/>
+</p>
 
 ---
 
