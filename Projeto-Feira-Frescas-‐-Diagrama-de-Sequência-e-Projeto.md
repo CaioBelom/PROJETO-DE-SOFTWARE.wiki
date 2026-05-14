@@ -26,7 +26,7 @@ Os diagramas representam o fluxo completo do sistema, desde a entrada do usuári
 # Diagrama de Classe de Projeto
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/65b51312-39bf-4d36-bed9-abec8d4845c5" width="1000"/>
+  <img src="https://github.com/user-attachments/assets/086ce7e2-3330-4eeb-95d7-171d69a0ff96" width="1000"/>
 </p>
 
 ---
